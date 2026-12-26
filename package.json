@@ -3,13 +3,13 @@
   "version": "0.1.0",
   "private": true,
   "description": "Dataset-driven, level-wise REST API competition platform MVP",
-  "main": "dist/index.js",
+  "main": "dist/runner.js",
   "scripts": {
-    "dev": "tsx watch src/index.ts",
+    "dev": "tsx watch src/runner.ts",
     "create-organizer": "tsx scripts/create-organizer.ts",
     "reset-organizer-password": "tsx scripts/reset-organizer-password.ts",
     "build": "tsc -p tsconfig.json",
-    "start": "node dist/index.js",
+    "start": "node dist/runner.js",
     "eval-worker": "node dist/evalWorker.js",
     "typecheck": "tsc --noEmit -p tsconfig.json"
   },

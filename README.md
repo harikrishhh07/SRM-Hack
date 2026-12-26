@@ -448,7 +448,7 @@ Configure:
 
 | Setting | Value |
 |---|---|
-| Root Directory | `api-arena` |
+| Root Directory | Repository root (the folder containing `package.json`) |
 | Framework Preset | Node.js / Other |
 | Output Directory | Leave unset |
 

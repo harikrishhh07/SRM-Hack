@@ -1,5 +1,5 @@
 import type { Request, Response } from "express";
-import app, { initializeStore } from "../src/server";
+import app, { initializeStore } from "../src/application";
 
 let storeReady: Promise<void> | undefined;
 

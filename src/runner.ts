@@ -1,4 +1,4 @@
-import app, { initializeStore } from "./server";
+import app, { initializeStore } from "./application";
 import { closeStore } from "./store";
 import { startEvalWorkerLoop } from "./evalWorker";
 
