@@ -7,7 +7,7 @@
     }
   ],
   "functions": {
-    "api/[...path].ts": {
+    "src/index.ts": {
       "includeFiles": "data/private/level3-expected.json"
     }
   }

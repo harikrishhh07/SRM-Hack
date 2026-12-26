@@ -456,8 +456,8 @@ The project root must point to the folder containing `package.json`.
 
 The Vercel configuration serves:
 
-- `public/` as the static frontend.
-- `api/` as the serverless API function.
+- `public/` as the static frontend, with `/` mapped to `index.html`.
+- `src/index.ts` as the Express serverless function for API requests.
 
 ### Step 4: Configure Environment Variables
 
